@@ -1,24 +1,12 @@
-# DZ Convoy - Project Status
+# DZ Convoy Status
 
-Version: 0.1.0
+Current stage: Initial Unreal C++ foundation.
 
-## Project foundation
-- [x] Git repository
-- [x] Unreal project descriptor
-- [x] C++ module foundation
-- [x] Core game mode
-- [x] Base vehicle input class
-- [x] Multiplayer data structure
-- [x] Local music data structure
+Repository: GitHub
+Platforms: Windows and Android
+Target players per room: 8
+Target engine: Unreal Engine 5
 
-## Next development tasks
-- [ ] Configure Chaos Vehicles
-- [ ] Build vehicle physics
-- [ ] Create vehicle cameras
-- [ ] Add lights and indicators
-- [ ] Build multiplayer room system
-- [ ] Implement local music file picker
-- [ ] Create the first playable map
-- [ ] Configure Android controls
-- [ ] Build and test Windows version
-- [ ] Build and test Android version
+The game is not yet compiled or playable.
+
+Next priority: Configure and test Chaos Vehicles.
