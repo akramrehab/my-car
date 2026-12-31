@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.6",
+  "Category": "Games",
+  "Description": "DZ Convoy - Algerian Open World Driving Simulator",
+  "Modules": [
+    {
+      "Name": "DZConvoy",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
